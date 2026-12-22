@@ -1,0 +1,61 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">XuanA — Engineer and Developer</title>
+  <desc id="desc">A dark, minimal banner with a cyan and violet gradient, a subtle grid, and a small code window.</desc>
+  <defs>
+    <linearGradient id="bg" x1="80" y1="20" x2="1120" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="100" y1="110" x2="650" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="0.52" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="line" x1="90" y1="0" x2="690" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 36) rotate(132) scale(390 470)">
+      <stop stop-color="#7C3AED" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#94A3B8" stroke-opacity="0.055"/>
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="28" fill="url(#grid)"/>
+  <rect width="1200" height="340" rx="28" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="27" stroke="#94A3B8" stroke-opacity="0.14"/>
+
+  <circle cx="94" cy="73" r="4" fill="#22D3EE" filter="url(#softGlow)"/>
+  <text x="112" y="80" fill="#94A3B8" font-size="16" font-weight="600" letter-spacing="3" font-family="Segoe UI, Arial, sans-serif">WELCOME TO MY GITHUB</text>
+
+  <text x="86" y="180" fill="url(#accent)" font-size="86" font-weight="750" letter-spacing="-3" font-family="Segoe UI, Arial, sans-serif">XuanA</text>
+  <text x="92" y="226" fill="#E5E7EB" font-size="25" font-weight="500" letter-spacing="5" font-family="Segoe UI, Arial, sans-serif">ENGINEER / DEVELOPER</text>
+  <rect x="92" y="253" width="540" height="2" rx="1" fill="url(#line)"/>
+  <text x="92" y="291" fill="#94A3B8" font-size="19" font-family="Segoe UI, Arial, sans-serif">Build with curiosity. Ship with care.</text>
+
+  <g>
+    <rect x="780" y="70" width="330" height="205" rx="20" fill="#0B1220" fill-opacity="0.9" stroke="#64748B" stroke-opacity="0.25"/>
+    <path d="M780 112H1110" stroke="#64748B" stroke-opacity="0.2"/>
+    <circle cx="810" cy="92" r="5" fill="#FB7185"/>
+    <circle cx="829" cy="92" r="5" fill="#FBBF24"/>
+    <circle cx="848" cy="92" r="5" fill="#34D399"/>
+    <text x="1068" y="98" text-anchor="end" fill="#64748B" font-size="13" font-family="Consolas, monospace">profile.js</text>
+
+    <text x="810" y="147" fill="#C084FC" font-size="18" font-family="Consolas, monospace">const <tspan fill="#7DD3FC">mindset</tspan><tspan fill="#CBD5E1"> = [</tspan></text>
+    <text x="832" y="177" fill="#A7F3D0" font-size="17" font-family="Consolas, monospace">"keep learning",</text>
+    <text x="832" y="205" fill="#A7F3D0" font-size="17" font-family="Consolas, monospace">"build useful things",</text>
+    <text x="832" y="233" fill="#A7F3D0" font-size="17" font-family="Consolas, monospace">"enjoy the process"</text>
+    <text x="810" y="260" fill="#CBD5E1" font-size="18" font-family="Consolas, monospace">];</text>
+  </g>
+
+  <path d="M1145 280V300H1125" stroke="#22D3EE" stroke-opacity="0.5" stroke-width="2"/>
+  <path d="M55 60V40H75" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="2"/>
+</svg>
