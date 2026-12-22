@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="assets/jason-profile.svg" alt="Jason Huang — Engineer and Developer" width="100%" />
+  <img src="assets/jason-ai.svg" alt="Jason Huang — AI Full-Stack Engineer" width="100%" />
 
   <h2>Hi, I'm Jason Huang. 👋</h2>
 
-  <p><strong>工程师 / 开发者</strong></p>
+  <p><strong>AI 全栈工程师</strong></p>
 
   <p>
     保持好奇，认真构建，把想法变成真正有用的作品。<br />
@@ -19,7 +19,7 @@
 
 ### About me
 
-I'm Jason Huang, an engineer and developer who enjoys turning ideas into useful software.
+I'm Jason Huang, an AI full-stack engineer who enjoys turning ideas into useful software.
 
 - **Build** — 喜欢把想法落地，持续完善自己的作品。
 - **Learn** — 保持开放，持续学习新的技术与方法。
