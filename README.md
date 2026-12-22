@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Jason Huang — Engineer and Developer" width="100%" />
+  <img src="assets/jason-banner.svg" alt="Jason Huang — Engineer and Developer" width="100%" />
 
   <h2>Hi, I'm Jason Huang. 👋</h2>
 
