@@ -1,37 +1,37 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="XuanA — Engineer and Developer" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Jason Huang — Engineer and Developer" width="100%" />
 
-  <h2>Hi there, I'm XuanA 👋</h2>
+  <h2>Hi, I'm Jason Huang. 👋</h2>
+
+  <p><strong>黄子杰 · 工程师 / 开发者</strong></p>
 
   <p>
-    <strong>工程师 · 开发者 &nbsp;|&nbsp; Engineer · Developer</strong>
+    保持好奇，认真构建，把想法变成真正有用的作品。<br />
+    Curious mind. Thoughtful code. Useful things.
   </p>
 
   <p>
-    用代码把想法变成作品，保持好奇，持续精进。<br />
-    Building useful software, exploring new ideas, and improving one commit at a time.
+    <strong><a href="https://github.com/Jas-Huang?tab=repositories">Explore my repositories →</a></strong>
   </p>
-
-  <a href="https://github.com/HXuanA?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_my_repositories-238636?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
-  </a>
 </div>
 
 ---
 
-### ✨ A little about me
+### About me
 
-- 💻 &nbsp;工程师 / 开发者，喜欢把想法变成真正可用的作品。
-- 🌱 &nbsp;持续学习、尝试新技术，也享受不断优化细节的过程。
-- 🎯 &nbsp;重视清晰的设计、可靠的实现，以及每一步扎实的进步。
+I'm Jason Huang（黄子杰）, an engineer and developer who enjoys turning ideas into useful software.
 
-### 📌 My corner of GitHub
+- **Build** — 喜欢把想法落地，持续完善自己的作品。
+- **Learn** — 保持开放，持续学习新的技术与方法。
+- **Refine** — 重视清晰的思路、可靠的实现和细节体验。
+
+### My corner of GitHub
 
 这里会记录我的项目、实验与学习所得。  
-Projects, experiments, and notes from my development journey — more is on the way.
+Projects, experiments, and notes from my development journey.
 
 <br />
 
 <div align="center">
-  <sub>Thanks for stopping by · 欢迎常来看看 ✦</sub>
+  <sub>Thanks for stopping by · 欢迎常来看看</sub>
 </div>
