@@ -1,6 +1,6 @@
 <svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Jason Huang — Engineer and Developer</title>
-  <desc id="desc">A minimal warm ivory and black banner for Jason Huang, with a JH monogram.</desc>
+  <title id="title">Jason Huang — AI Full-Stack Engineer</title>
+  <desc id="desc">A minimal warm ivory and black banner for Jason Huang, AI full-stack engineer, with a JH monogram.</desc>
   <defs>
     <linearGradient id="paper" x1="60" y1="20" x2="820" y2="300" gradientUnits="userSpaceOnUse">
       <stop stop-color="#F8F6F0"/>
@@ -15,7 +15,7 @@
   <text x="111" y="67" fill="#6B6B63" font-size="15" font-weight="600" letter-spacing="3" font-family="Segoe UI, Arial, sans-serif">WELCOME TO MY GITHUB</text>
 
   <text x="86" y="159" fill="#171717" font-size="76" font-weight="700" letter-spacing="-2.5" font-family="Segoe UI, Arial, sans-serif">Jason Huang</text>
-  <text x="91" y="205" fill="#575750" font-size="22" font-weight="500" letter-spacing="2" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif">工程师 / 开发者</text>
+  <text x="91" y="205" fill="#575750" font-size="22" font-weight="500" letter-spacing="2" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif">AI 全栈工程师</text>
 
   <rect x="92" y="232" width="620" height="1" fill="#C9C4B8"/>
   <text x="92" y="268" fill="#6B6B63" font-size="17" font-family="Consolas, monospace">@Jas-Huang</text>
@@ -26,5 +26,5 @@
   <circle cx="906" cy="61" r="5" fill="#E85D3D"/>
   <text x="1025" y="173" text-anchor="middle" fill="#F5F2E9" font-size="116" font-weight="700" letter-spacing="-7" font-family="Segoe UI, Arial, sans-serif">JH</text>
   <rect x="956" y="204" width="138" height="2" fill="#E85D3D"/>
-  <text x="1025" y="241" text-anchor="middle" fill="#B7B7AE" font-size="14" font-weight="500" letter-spacing="3" font-family="Segoe UI, Arial, sans-serif">ENGINEER / DEVELOPER</text>
+  <text x="1025" y="241" text-anchor="middle" fill="#B7B7AE" font-size="13" font-weight="500" letter-spacing="2.2" font-family="Segoe UI, Arial, sans-serif">AI FULL-STACK ENGINEER</text>
 </svg>
